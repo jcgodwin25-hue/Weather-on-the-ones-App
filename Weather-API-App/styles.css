@@ -1,0 +1,55 @@
+body {
+  background: radial-gradient(
+    ellipse at center,
+    #2865B5 0%,
+    #174A91 40%,
+    #0A285C 75%,
+    #020D26 100%
+);
+
+display: flex;
+justify-content: center;
+align-items: center;
+
+margin: 0;
+min-height: 100vh;
+background-repeat: no-repeat;
+background-attachment: fixed;
+}
+
+.container {
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 40px;
+    border-radius: 15px;
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+input, {
+    padding: 10px;
+    margin: 5px;
+    border: none;
+    background-color: white;
+    outline: none;
+    font-size: 14px;
+
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #2865B5;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#weatherResult {
+    margin-top: 20px;
+    font-size: 1.2em;
+}
